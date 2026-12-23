@@ -33,7 +33,7 @@ android {
         targetCompatibility JavaVersion.VERSION_11
     }
 
-    namespace 'moe.feng.common.view.breadcrumbs'
+    namespace = 'moe.feng.common.view.breadcrumbs'
     buildFeatures.buildConfig = true
 }
 
